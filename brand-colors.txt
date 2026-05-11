@@ -1,0 +1,8 @@
+Navy: #071A2D
+Deep Navy: #03111F
+Gold: #C9A227
+Soft Gold: #E7C766
+White: #FFFFFF
+Light Background: #F7F9FC
+Text Dark: #1F2937
+Muted Text: #6B7280

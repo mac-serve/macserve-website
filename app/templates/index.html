@@ -1,0 +1,656 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<nav class="navbar navbar-expand-lg fixed-top premium-navbar">
+    <div class="container">
+        <a class="navbar-brand brand-logo" href="#">
+            <img src="/static/images/logo-light.png" alt="Mac-Serve Logo" style="height: 42px;">
+        </a>
+
+        <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+                <li class="nav-item ms-lg-3">
+                    <a class="btn btn-gold" href="#quote">Request a Quote</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<section class="hero-section">
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+        <div class="row align-items-center">
+            <div class="col-lg-7">
+                <p class="eyebrow">Digital systems • Automation • Data • Technical solutions</p>
+
+                <h1>
+                    We build professional digital systems that help businesses work smarter.
+                </h1>
+
+                <p class="hero-text">
+                    Mac-Serve designs and develops modern websites, business systems, automation tools,
+                    data solutions, machine learning models, mobile applications and custom technical platforms
+                    for organisations that want reliable technology with a premium finish.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#quote" class="btn btn-gold btn-lg">Start Your Project</a>
+                    <a href="#services" class="btn btn-outline-light btn-lg">View Services</a>
+                </div>
+
+                <div class="hero-proof">
+                    <div>
+                        <strong>27+</strong>
+                        <span>Projects Delivered</span>
+                    </div>
+                    <div>
+                        <strong>Ntswane</strong>
+                        <span>Community Broadcast System</span>
+                    </div>
+                    <div>
+                        <strong>Business-first</strong>
+                        <span>Practical Technical Solutions</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5 mt-5 mt-lg-0">
+                <div class="hero-card">
+                    <h3>What we help with</h3>
+                    <ul>
+                        <li>Business websites that build trust</li>
+                        <li>Internal systems that reduce manual work</li>
+                        <li>Automation for repetitive operations</li>
+                        <li>Data cleaning, reporting and dashboards</li>
+                        <li>Mobile apps and technical platforms</li>
+                    </ul>
+                    <a href="#quote" class="small-link">Tell us what you need →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="section light-section" id="services">
+    <div class="container">
+        <div class="section-heading text-center">
+            <p class="eyebrow-dark">Our Services</p>
+            <h2>Clear technical services built around business value.</h2>
+            <p>
+                We do not just write code. We help you understand the problem, design the system,
+                build the solution, and make sure it works in the real world.
+            </p>
+        </div>
+
+        <div class="row g-4 mt-4">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <span class="service-number">01</span>
+                    <h4>Web App Development</h4>
+                    <p>
+                        Custom business systems, admin dashboards, client portals, booking platforms,
+                        reporting tools and workflow systems.
+                    </p>
+                    <h6>Benefits</h6>
+                    <ul>
+                        <li>Centralised business operations</li>
+                        <li>Secure login and controlled access</li>
+                        <li>Better tracking, reporting and accountability</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <span class="service-number">02</span>
+                    <h4>Website Development</h4>
+                    <p>
+                        Premium websites for businesses that need a strong online presence, clear messaging
+                        and professional lead generation.
+                    </p>
+                    <h6>Benefits</h6>
+                    <ul>
+                        <li>Builds trust with potential clients</li>
+                        <li>Explains your services clearly</li>
+                        <li>Turns visitors into quote requests</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <span class="service-number">03</span>
+                    <h4>Data Analysis</h4>
+                    <p>
+                        We help businesses understand their numbers through dashboards, reports,
+                        summaries, trends and decision-focused insights.
+                    </p>
+                    <h6>Benefits</h6>
+                    <ul>
+                        <li>Better business decisions</li>
+                        <li>Clear view of performance</li>
+                        <li>Identify patterns, risks and opportunities</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <span class="service-number">04</span>
+                    <h4>Data Cleaning</h4>
+                    <p>
+                        We clean, organise and prepare messy spreadsheets, client lists, operational data
+                        and business records for proper use.
+                    </p>
+                    <h6>Benefits</h6>
+                    <ul>
+                        <li>Removes duplicates and errors</li>
+                        <li>Improves data quality</li>
+                        <li>Prepares data for systems and reporting</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <span class="service-number">05</span>
+                    <h4>Data Automation</h4>
+                    <p>
+                        Automated data imports, exports, reports, notifications, scheduled jobs and
+                        repeatable data processing workflows.
+                    </p>
+                    <h6>Benefits</h6>
+                    <ul>
+                        <li>Saves time on repetitive tasks</li>
+                        <li>Reduces human error</li>
+                        <li>Creates consistent business outputs</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <span class="service-number">06</span>
+                    <h4>Process Automation</h4>
+                    <p>
+                        We turn manual business processes into structured digital workflows using forms,
+                        approvals, alerts and dashboards.
+                    </p>
+                    <h6>Benefits</h6>
+                    <ul>
+                        <li>Improves operational speed</li>
+                        <li>Reduces admin pressure</li>
+                        <li>Creates clear process visibility</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <span class="service-number">07</span>
+                    <h4>Machine Learning Models</h4>
+                    <p>
+                        Practical ML solutions for predictions, classification, recommendations,
+                        anomaly detection and business intelligence.
+                    </p>
+                    <h6>Benefits</h6>
+                    <ul>
+                        <li>Turns data into predictions</li>
+                        <li>Supports smarter decision-making</li>
+                        <li>Can improve over time with better data</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card">
+                    <span class="service-number">08</span>
+                    <h4>Mobile Apps</h4>
+                    <p>
+                        Mobile app concepts, prototypes and production-ready apps for client portals,
+                        business tools and customer engagement.
+                    </p>
+                    <h6>Benefits</h6>
+                    <ul>
+                        <li>Improves customer access</li>
+                        <li>Creates a modern user experience</li>
+                        <li>Supports business growth beyond the website</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="service-card featured-service">
+                    <span class="service-number">09</span>
+                    <h4>Technical Solutions</h4>
+                    <p>
+                        If your business has a technical problem, we help design the right solution:
+                        systems, integrations, hosting, messaging, automation or custom tools.
+                    </p>
+                    <h6>Benefits</h6>
+                    <ul>
+                        <li>Problem-solving before development</li>
+                        <li>Custom solution design</li>
+                        <li>Support from idea to deployment</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<section class="section navy-section" id="portfolio">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-5">
+                <p class="eyebrow">Portfolio & Capability</p>
+                <h2>Built from real business problems, not theory.</h2>
+                <p>
+                    Mac-Serve focuses on practical, business-ready systems. Our portfolio includes
+                    community communication systems, client data handling, web platforms, automation concepts,
+                    reporting workflows and custom technical solutions.
+                </p>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="portfolio-card">
+                    <div class="portfolio-badge">Featured Project</div>
+                    <h3>Ntswane Community Broadcast System</h3>
+                    <p>
+                        A community communication platform designed to help administrators publish notices,
+                        manage client records, and support mass communication through digital channels.
+                    </p>
+
+                    <div class="row g-3 mt-3">
+                        <div class="col-md-6">
+                            <div class="mini-feature">
+                                <strong>Client Management</strong>
+                                <span>Structured resident/client records with searchable data.</span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="mini-feature">
+                                <strong>Broadcast Notices</strong>
+                                <span>Admin-managed public notices for community updates.</span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="mini-feature">
+                                <strong>Messaging Foundation</strong>
+                                <span>Prepared for SMS, WhatsApp and email communication workflows.</span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="mini-feature">
+                                <strong>Client Portal Direction</strong>
+                                <span>Designed with future self-service and profile updates in mind.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <hr>
+
+                    <p class="small-muted">
+                        This project reflects our approach to building practical, scalable systems that solve real business problems.
+                        Additional case studies and detailed project breakdowns are available upon request.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="stats-row mt-5">
+            <div>
+                <strong>27+</strong>
+                <span>Projects and technical tasks completed</span>
+            </div>
+            <div>
+                <strong>FastAPI</strong>
+                <span>Modern backend development</span>
+            </div>
+            <div>
+                <strong>Automation</strong>
+                <span>Reduced manual business work</span>
+            </div>
+            <div>
+                <strong>Data</strong>
+                <span>Cleaning, reporting and analysis</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="section light-section" id="about">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <div class="about-image-placeholder">
+                    <span>Mac-Serve</span>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <p class="eyebrow-dark">About Mac-Serve</p>
+                <h2>We help businesses move from manual work to professional digital systems.</h2>
+
+                <p>
+                    Mac-Serve was created with a simple belief: many businesses do not need complicated technology —
+                    they need the right technology, built properly, explained clearly, and aligned with how they
+                    actually operate.
+                </p>
+
+                <p>
+                    We work with clients who need websites, internal systems, automation, data handling,
+                    reporting, communication tools and custom technical solutions. Our approach is business-first:
+                    we listen, understand the process, identify the gaps, and then build solutions that are practical,
+                    reliable and easy to use.
+                </p>
+
+                <p>
+                    Whether the project is a public website, a client portal, a data automation workflow,
+                    a mobile app idea or a full business system, our goal is to deliver technology that feels premium,
+                    solves real problems and supports long-term growth.
+                </p>
+
+                <div class="about-points">
+                    <div>
+                        <strong>01</strong>
+                        <span>We understand the business problem first.</span>
+                    </div>
+                    <div>
+                        <strong>02</strong>
+                        <span>We design a clean technical solution.</span>
+                    </div>
+                    <div>
+                        <strong>03</strong>
+                        <span>We build, test and prepare for real-world use.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="section process-section">
+    <div class="container">
+        <div class="section-heading text-center">
+            <p class="eyebrow-dark">Our Process</p>
+            <h2>A professional process from idea to delivery.</h2>
+        </div>
+
+        <div class="row g-4 mt-4">
+            <div class="col-md-3">
+                <div class="process-card">
+                    <span>01</span>
+                    <h5>Discovery</h5>
+                    <p>We understand your business, current process and project requirements.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="process-card">
+                    <span>02</span>
+                    <h5>Planning</h5>
+                    <p>We define the structure, features, data flow and best technical approach.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="process-card">
+                    <span>03</span>
+                    <h5>Development</h5>
+                    <p>We build the system with clean screens, backend logic and database structure.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="process-card">
+                    <span>04</span>
+                    <h5>Delivery</h5>
+                    <p>We test, polish and prepare the system for launch, handover or deployment.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="section testimonials-section" id="testimonials">
+    <div class="container">
+        <div class="section-heading text-center">
+            <p class="eyebrow-dark">Client Feedback</p>
+            <h2>Trust built through useful solutions.</h2>
+            <p>These testimonials are placeholders for now. Replace them with real approved client feedback before final launch.</p>
+        </div>
+
+        <div class="row g-4 mt-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="testimonial-card">
+                    <p>
+                        “Mac-Serve helped us turn a complex communication need into a structured digital system.
+                        The Ntswane platform gave us a professional foundation for community updates and client records.”
+                    </p>
+                    <strong>Ntswane Village</strong>
+                    <span>Community Broadcast System</span>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="testimonial-card">
+                    <p>
+                        “The process was clear from the beginning. They understood what our business needed
+                        and translated it into a clean, practical system.”
+                    </p>
+                    <strong>Placeholder Client</strong>
+                    <span>Business System Project</span>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="testimonial-card">
+                    <p>
+                        “Our manual data work became easier to manage. The automation approach saved time
+                        and reduced mistakes in our reporting process.”
+                    </p>
+                    <strong>Placeholder Client</strong>
+                    <span>Data Automation</span>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="testimonial-card">
+                    <p>
+                        “Professional, responsive and solution-driven. The final website looked premium
+                        and gave our business a stronger online presence.”
+                    </p>
+                    <strong>Placeholder Client</strong>
+                    <span>Website Development</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="section quote-section" id="quote">
+    <div class="container">
+        <div class="quote-wrapper">
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <p class="eyebrow">Request a Quote</p>
+                    <h2>Tell us what you want to build.</h2>
+                    <p>
+                        Share your project details and upload a requirements document if you already have one.
+                        We will review your request and prepare the best technical direction.
+                    </p>
+
+                    <div class="quote-contact-card">
+                        <h5>Good requirements include:</h5>
+                        <ul>
+                            <li>What problem you want to solve</li>
+                            <li>Who will use the system</li>
+                            <li>Features you already know you need</li>
+                            <li>Any files, spreadsheets or examples</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+
+                    {% if success %}
+                        <div class="alert alert-success">
+                            Your quote request has been submitted successfully. We will review it and respond.
+                        </div>
+                    {% endif %}
+
+                    {% if error == "invalid_file" %}
+                        <div class="alert alert-danger">
+                            Invalid file type. Please upload PDF, Word, Excel or image files only.
+                        </div>
+                    {% endif %}
+
+                    <form class="quote-form" action="/quote-request" method="post" enctype="multipart/form-data">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label>Your Name</label>
+                                <input type="text" name="name" required class="form-control">
+                            </div>
+
+                            <div class="col-md-6">
+                                <label>Business Name</label>
+                                <input type="text" name="business_name" class="form-control">
+                            </div>
+
+                            <div class="col-md-6">
+                                <label>Email Address</label>
+                                <input type="email" name="email" required class="form-control">
+                            </div>
+
+                            <div class="col-md-6">
+                                <label>Phone Number</label>
+                                <input type="text" name="phone" required class="form-control">
+                            </div>
+
+                            <div class="col-md-6">
+                                <label>Service Needed</label>
+                                <select name="service_needed" required class="form-select">
+                                    <option value="">Select service</option>
+                                    <option>Website Development</option>
+                                    <option>Web App Development</option>
+                                    <option>Data Analysis</option>
+                                    <option>Data Cleaning</option>
+                                    <option>Data Automation</option>
+                                    <option>Process Automation</option>
+                                    <option>Machine Learning Models</option>
+                                    <option>Mobile Apps</option>
+                                    <option>Technical Solution</option>
+                                    <option>Not Sure Yet</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label>Project Timeline</label>
+                                <select name="project_timeline" class="form-select">
+                                    <option value="">Select timeline</option>
+                                    <option>Urgent</option>
+                                    <option>Within 2 weeks</option>
+                                    <option>Within 1 month</option>
+                                    <option>Within 3 months</option>
+                                    <option>Still planning</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label>Budget Range</label>
+                                <select name="budget_range" class="form-select">
+                                    <option value="">Optional</option>
+                                    <option>Below R10,000</option>
+                                    <option>R10,000 - R25,000</option>
+                                    <option>R25,000 - R50,000</option>
+                                    <option>R50,000 - R100,000</option>
+                                    <option>Above R100,000</option>
+                                    <option>Not sure yet</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label>Upload Requirements File</label>
+                                <input type="file" name="attachment" class="form-control">
+                            </div>
+
+                            <div class="col-12">
+                                <label>Project Description</label>
+                                <textarea name="project_description" required class="form-control" rows="6"
+                                          placeholder="Tell us what you need, what problem you want to solve, and what the system should do."></textarea>
+                            </div>
+
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-gold btn-lg w-100">
+                                    Submit Quote Request
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<footer class="footer">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-6">
+                <img src="/static/images/logo-light.png" style="height: 40px; margin-bottom: 10px;">
+                <p>
+                    Premium digital systems, automation, data solutions and technical platforms
+                    for growing businesses.
+                </p>
+            </div>
+
+            <div class="col-md-3">
+                <h6>Services</h6>
+                <a href="#services">Web Apps</a>
+                <a href="#services">Automation</a>
+                <a href="#services">Data Solutions</a>
+                <a href="#services">Mobile Apps</a>
+            </div>
+
+            <div class="col-md-3">
+                <h6>Start</h6>
+                <a href="#quote">Request a Quote</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#about">About</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 Mac-Serve. All rights reserved.</span>
+            <span>Built for professional digital growth.</span>
+        </div>
+    </div>
+</footer>
+
+{% endblock %}
